@@ -1,0 +1,92 @@
+@media only screen and (max-width: 850px) {
+    .navbar {
+        padding: 0;
+    }
+    .logo {
+        position: absolute;
+        top: 30px;
+        left: 30px;
+    }
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+        height: 100vh;
+        justify-content: center;
+        background-color: rgb(127, 97, 199);
+        margin-top: -900px;
+        transition: all 0.5s ease;
+    }
+    .mobile-menu {
+        margin-top: 0px;
+        border-bottom-right-radius: 30%;
+    }
+    .nav-links li {
+        margin: 30px auto; 
+    }
+    .navbar .menu-btn {
+        display: block;  
+    }
+
+    /* section starts here */
+    .row {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+    .explore {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        margin: 0 auto;
+    }
+    .explore .line {
+        width: 120px;
+        margin-left: 280px;
+        margin-top: -65px;
+        margin-right: 280px;
+    }
+    .explore h5 {
+        margin: 0 auto;
+        margin-bottom: 40px;
+    }
+    .explore p {
+        max-width: 100%;
+        text-align: center;
+        margin: 0 auto;
+    }
+    .explore .btn {
+        margin-right: 250px;
+        margin-top: -20px;
+    }
+
+    .cours-main {
+        max-width: 100%;
+        height: auto;
+        flex-direction: column;
+        gap: 30px;
+    }  
+}
+
+
+@media (max-width: 900px) {
+    .footer-inner {
+        grid-template-columns: 1fr 1fr;
+    }
+    .brand, .subscribe { 
+        grid-column: 1 / -1; 
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-inner { 
+        grid-template-columns: 1fr;
+        padding-top: 3rem;
+    }
+    .footer-bottom-inner {
+        flex-direction: column;
+        text-align: center;
+    }
+  
+}
